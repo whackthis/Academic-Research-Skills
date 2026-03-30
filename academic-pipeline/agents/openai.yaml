@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Academic Pipeline"
+  short_description: "Coordinate research, writing, review, and revision stages."
+  default_prompt: "Use $academic-pipeline to manage my research-to-paper workflow."
+
+policy:
+  allow_implicit_invocation: true

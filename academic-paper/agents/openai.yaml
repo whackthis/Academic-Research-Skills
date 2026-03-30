@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Academic Paper"
+  short_description: "Draft, plan, revise, and format academic papers."
+  default_prompt: "Use $academic-paper to help me plan, draft, or revise an academic manuscript."
+
+policy:
+  allow_implicit_invocation: true

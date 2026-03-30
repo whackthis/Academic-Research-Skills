@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Paper Reviewer"
+  short_description: "Review manuscripts and verify revision responses."
+  default_prompt: "Use $academic-paper-reviewer to review my manuscript or verify my revisions."
+
+policy:
+  allow_implicit_invocation: true
