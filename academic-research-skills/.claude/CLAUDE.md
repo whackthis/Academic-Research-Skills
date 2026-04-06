@@ -2,14 +2,17 @@
 
 A suite of Claude Code skills for rigorous academic research, paper writing, peer review, and pipeline orchestration.
 
+This file applies to the canonical package rooted at `academic-research-skills/`.
+If you are working from the repository root and see duplicated top-level skill folders, prefer the nested `academic-research-skills/` tree unless you are explicitly comparing mirrors.
+
 ## Skills Overview
 
 | Skill | Purpose | Key Modes |
 |-------|---------|-----------|
-| `deep-research` v2.2 | Universal 10-agent research team | full, quick, socratic, review, lit-review, fact-check |
-| `academic-paper` v2.2 | 10-agent academic paper writing | full, plan, outline-only, revision, abstract-only, lit-review, format-convert, citation-check |
-| `academic-paper-reviewer` v1.3 | Multi-perspective paper review (5 reviewers) | full, re-review, quick, methodology-focus, guided |
-| `academic-pipeline` v2.2 | Full pipeline orchestrator | (coordinates all above) |
+| `deep-research` v2.4 | Universal 13-agent research team | full, quick, socratic, review, lit-review, fact-check, systematic-review |
+| `academic-paper` v2.5 | 12-agent academic paper writing | full, plan, revision, revision-coach, bilingual-abstract, writing-polish, format-convert, citation-check, full-auto |
+| `academic-paper-reviewer` v1.4 | Multi-perspective paper review (7 agents) | full, re-review, quick, methodology-focus, guided |
+| `academic-pipeline` v2.7 | Full pipeline orchestrator | (coordinates all above) |
 
 ## Routing Rules
 
@@ -54,7 +57,7 @@ Materials: Complete paper text. field_analyst_agent auto-detects domain and conf
 Materials: Editorial Decision Letter, Revision Roadmap, Per-reviewer detailed comments
 
 ## Version Info
-- **Version**: 2.0
-- **Last Updated**: 2025-03-05
+- **Version**: 2.9
+- **Last Updated**: 2026-03-27
 - **Author**: Cheng-I Wu
 - **License**: CC-BY-NC 4.0
